@@ -1,0 +1,22 @@
+{
+  "dependencies": {
+    "appInsights1": {
+      "type": "appInsights.sdk"
+    },
+    "storage1": {
+      "type": "storage.emulator",
+      "connectionId": "AzureWebJobsStorage"
+    },
+    "secrets1": {
+      "type": "secrets.user"
+    },
+    "storage2": {
+      "serviceConnectorResourceId": "/subscriptions/[parameters('subscriptionId')]/resourceGroups/[parameters('serviceConnectorResourceGroupName')]/providers/Microsoft.ServiceLinker/locations/uksouth/connectors/caminhostorage_7CBBFE44DE, /subscriptions/49175c01-02a7-44bb-b379-2c06f4aae5b4/resourceGroups/rg-aiworkshop-jn/providers/Microsoft.ServiceLinker/locations/uksouth/connectors/caminhostorage_AD272E4BAB",
+      "secretStore": "LocalSecretsFile",
+      "resourceId": "/subscriptions/[parameters('subscriptionId')]/resourceGroups/[parameters('resourceGroupName')]/providers/Microsoft.Storage/storageAccounts/storaccaiworkshopjn",
+      "type": "storage.azure",
+      "connectionId": "caminho-storage",
+      "dynamicId": null
+    }
+  }
+}
